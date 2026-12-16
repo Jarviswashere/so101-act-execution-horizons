@@ -1,0 +1,39 @@
+cameras:
+  scene:
+    name: Samsung SlimFit Cam
+    index: 1
+    fingerprint:
+      width: 1920
+      height: 1080
+      fps:
+      - 24
+      - 5
+      - 30
+    width: 640
+    height: 480
+    fps: 24
+    rotation: 0
+    fourcc: MJPG
+    backend: 1200
+    required: true
+    note: Overhead desk view, 640x480 landscape.
+  wrist:
+    name: USB Camera
+    index: 0
+    fingerprint:
+      width: 1920
+      height: 1080
+      fps:
+      - 15
+      - 25
+    width: 1280
+    height: 720
+    capture_width: 1920
+    capture_height: 1080
+    fps: 25
+    rotation: 0
+    fourcc: MJPG
+    warmup_s: 5
+    backend: 1200
+    required: true
+    note: Verify camera mounting and native stream before use. The policy key is wrist.
