@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this trial runner or analysis, please cite this software and link to the trial dataset."
+type: software
+title: "When Should a Robot Replan? 60 Real-World Trials with ACT"
+authors:
+  - name: "Robo Labs"
+    website: "https://github.com/Jarviswashere"
+version: "0.1.0"
+date-released: 2026-12-16
+license: Apache-2.0
+repository-code: "https://github.com/Jarviswashere/so101-act-execution-horizons"
+url: "https://huggingface.co/datasets/ChaptTwoTonyStark/so101-act-execution-horizons"
+abstract: >-
+  Trial software, offline replay and analysis for a block-to-bowl experiment on an SO-101.
+  One frozen ACT policy predicted 200 actions and executed 80, 92 or 100 before replanning.
+  The 60 physical runs were collected in fixed order and scored retrospectively from video.
+keywords:
+  - SO-101
+  - robotics
+  - imitation learning
+  - action chunking
+  - execution horizon

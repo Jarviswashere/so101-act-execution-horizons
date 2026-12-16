@@ -1,6 +1,8 @@
 [project]
 name = "so101-act-execution-horizons"
 version = "0.1.0"
+license = "Apache-2.0"
+authors = [{ name = "Robo Labs" }]
 description = "SO-101 arm tooling on top of LeRobot: ACT trial evaluation"
 requires-python = ">=3.12"
 

@@ -2,7 +2,7 @@
 
 **60 physical trials · SO-101 · Action Chunking with Transformers**
 
-[Watch all 60 trials](https://huggingface.co/spaces/ChaptTwoTonyStark/so101-trial-viewer) · [Dataset and videos](https://huggingface.co/datasets/ChaptTwoTonyStark/so101-act-execution-horizons) · [Methods](analysis/README.md) · [Original trial screen and checklist](runner/README.md)
+[Watch all 60 trials](https://huggingface.co/spaces/ChaptTwoTonyStark/so101-trial-viewer) · [Dataset and videos](https://huggingface.co/datasets/ChaptTwoTonyStark/so101-act-execution-horizons) · [Methods](analysis/README.md) · [Cite this work](CITATION.cff) · [Original trial screen and checklist](runner/README.md)
 
 My SO-101 had one job. Pick up a white block and drop it into a green bowl.
 
@@ -169,3 +169,11 @@ The three additional misses at 100 are worth investigating. One session cannot e
 [ACT](https://roboticsproceedings.org/rss19/p016.html) introduced action chunking for this class of manipulation policies. [PACE, Figure 4](https://arxiv.org/html/2606.00537v4#S4.SS4) studies execution length across tasks. This project compares three fixed cutoffs. It does not implement or validate adaptive PACE.
 
 [How the original scripts were packaged](docs/provenance.md) · [Test report](docs/verification.md) · [LeRobot ACT implementation](https://github.com/huggingface/lerobot/blob/v0.6.1/src/lerobot/policies/act/modeling_act.py)
+
+## Citation and license
+
+Robo Labs (2026). *When Should a Robot Replan? 60 Real-World Trials with ACT* (v0.1.0) [Software]. [GitHub](https://github.com/Jarviswashere/so101-act-execution-horizons).
+
+Use [CITATION.cff](CITATION.cff) for citation metadata. If you use the recordings or placement labels, please also link to the [60-trial dataset](https://huggingface.co/datasets/ChaptTwoTonyStark/so101-act-execution-horizons).
+
+The original software and documentation are licensed under the [Apache License 2.0](LICENSE). [Model attribution](assets/so101/SOURCE.md) covers the third-party robot description and derived geometry. The software license does not grant additional rights to the trial recordings, images, datasets or model weights.
